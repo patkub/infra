@@ -21,10 +21,10 @@
   "keywords": [],
   "author": "Patrick Kubiak <epicpatka@gmail.com>",
   "license": "MIT",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.28.0",
   "devDependencies": {
     "@auth0/actions": "^0.37.0",
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@vitest/coverage-v8": "^5.1.2",
     "vitest": "^5.1.2"
   }
