@@ -66,6 +66,8 @@ Create `terraform.tfvars` with:
 ```bash
 # Cloudflare Account API Token ( https://developers.cloudflare.com/fundamentals/api/get-started/account-owned-tokens/ )
 cf_api_token                        = "..."
+# Cloudflare Domain Overview Account ID
+cf_account_id                       = "..."
 # Cloudflare Domain Overview API Zone ID
 cf_zone_id                          = "..."
 # Cloudflare Access Team Name
