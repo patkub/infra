@@ -21,9 +21,9 @@
   "keywords": [],
   "author": "Patrick Kubiak <epicpatka@gmail.com>",
   "license": "MIT",
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.1",
   "devDependencies": {
-    "@auth0/actions": "^0.37.0",
+    "@auth0/actions": "^0.38.0",
     "@biomejs/biome": "2.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "vitest": "^5.1.2"
